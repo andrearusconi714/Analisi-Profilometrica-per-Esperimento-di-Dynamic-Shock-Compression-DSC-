@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Analisi automatica dei profili Veeco Dektak 8 - campioni di pirite.
+Analisi automatica dei profili Veeco Dektak 8 - campioni di FeS2 (pirite) e di FeS.
 
 Il programma:
 - legge tutti i CSV nelle cartelle profilometro_1 e profilometro_2;
@@ -23,7 +23,7 @@ Il programma:
   sola direzione, usa quella e segnala che la valutazione e' monodirezionale.
 
 Assunzioni fisiche ricavate dalle informazioni dell'utente:
-- la scansione inizia sulla superficie della pirite;
+- la scansione inizia sulla superficie della FeS2 (pirite) e di FeS;
 - la scansione procede fino al bordo del campione e poi sul portacampione;
 - il profilo Z e' espresso in micrometri;
 - il raggio nominale della punta e' 2.5 micrometri (viene letto dai metadati
